@@ -76,7 +76,7 @@ function TemplatesContent() {
             Themes
           </span>
           <div className="flex flex-col gap-2">
-            {["Floral", "Palace", "Peacock"].map((theme) => {
+            {["Floral", "Palace", "Peacock", "Traditional", "Radha Krishna"].map((theme) => {
               const isChecked = selectedThemes.includes(theme)
               return (
                 <label key={theme} className="flex  items-center gap-3 py-1 text-sm font-inter font-normal text-zinc-700 hover:text-zinc-900 cursor-pointer select-none">
@@ -109,7 +109,8 @@ function TemplatesContent() {
               "Buddhist",
               "Maharastrian",
               "Gujrati",
-              "Bengali"
+              "Bengali",
+              "Telugu"
             ].map((culture) => {
               const isChecked = selectedCultures.includes(culture)
               return (
