@@ -26,6 +26,7 @@ export const allTemplates: Template[] = [
   { id: "14", name: "First Birthday Wild", category: "Birthday", language: "english", price: 0, colors: ["#F0F9FF", "#38BDF8"], emoji: "❄️", svg: "/assets/cards/greeting-card-14.svg", thumbnail: "/assets/cards/thumbnails/greeting-card-14.png", theme: "Palace", culture: "Hindu" },
   { id: "15", name: "Andhra Traditional", category: "Wedding", language: "english", price: 0, colors: ["#F0F9FF", "#38BDF8"], emoji: "❄️", svg: "/assets/cards/greeting-card-15.svg", thumbnail: "/assets/cards/thumbnails/greeting-card-15.png", culture: "Telugu" },
   { id: "16", name: "Radha Krishna", category: "Wedding", language: "english", price: 0, colors: ["#F0F9FF", "#38BDF8"], emoji: "❄️", svg: "/assets/cards/greeting-card-16.svg", thumbnail: "/assets/cards/thumbnails/greeting-card-16.png",theme: "Radha Krishna", culture: "Hindu" },
+  { id: "17", name: "A Bunch of Flowers", category: "Wedding", language: "english", price: 0, colors: ["#F0F9FF", "#38BDF8"], emoji: "❄️", svg: "/assets/cards/greeting-card-17.svg", thumbnail: "/assets/cards/thumbnails/greeting-card-17.png",theme: "Minimal", culture: "Hindu" },
 ]
 
 const byId = new Map(allTemplates.map((t) => [t.id, t]))
