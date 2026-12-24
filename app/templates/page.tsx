@@ -48,13 +48,13 @@ function TemplatesContent() {
       // Theme match (if any is selected, template theme must match one of them)
       const matchesTheme =
         selectedThemes.length === 0 ||
-        (template.theme && selectedThemes.includes(template.theme))
+        (template.theme && template.theme.some((theme) => selectedThemes.includes(theme)))
       if (!matchesTheme) return false
 
       // Culture match (if any is selected, template culture must match one of them)
       const matchesCulture =
         selectedCultures.length === 0 ||
-        (template.culture && selectedCultures.includes(template.culture))
+        (template.culture && template.culture.some((culture) => selectedCultures.includes(culture)))
       if (!matchesCulture) return false
 
       // Language match (if any is selected, template language must match one of them)
